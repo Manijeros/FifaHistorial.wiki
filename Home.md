@@ -22,7 +22,7 @@ Entre todos los que nunca estuvieron en la maxima categoria se juega una copa pa
 
 ## Potterliga
 
-## Copa Fifighter
+## [Copa Fifaighter](https://github.com/Manijeros/FifaHistorial/wiki/Copa-Fifighter)
 Eliminatoria donde el resultado del partido se determina no solo por los goles sino también la cantidad de tarjetas amarillas y rojas de cada equipo.
 
 ## Liga Manija
